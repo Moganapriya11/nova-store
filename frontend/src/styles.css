@@ -32,7 +32,6 @@ body {
   word-break: break-word;
 }
 
-/* Header & Navigation */
 .nova-header {
   position: sticky;
   top: 0;
@@ -335,7 +334,6 @@ body {
   font-weight: 600;
 }
 
-/* Buttons & Links */
 .nova-btn-primary {
   background-color: var(--nova-primary);
   border-color: var(--nova-primary);
@@ -380,7 +378,6 @@ body {
   text-decoration: underline;
 }
 
-/* Hero & Surfaces */
 .nova-hero {
   background: linear-gradient(135deg, #edf3ff 0%, #dbe7ff 55%, #eef4ff 100%);
   border: 1px solid #d4e2ff;
@@ -439,7 +436,6 @@ body {
   object-fit: cover;
 }
 
-/* Section Headers */
 .nova-section-header {
   display: flex;
   justify-content: space-between;
@@ -459,7 +455,6 @@ body {
   margin-bottom: 0;
 }
 
-/* Cards & Grids */
 .nova-panel {
   background-color: var(--nova-surface);
   border: 1px solid var(--nova-border);
@@ -604,7 +599,6 @@ body {
   object-fit: contain;
 }
 
-/* Filter Sidebar */
 .nova-filter-panel {
   padding: 1.15rem;
 }
@@ -644,7 +638,6 @@ body {
   gap: 0.75rem;
 }
 
-/* Product Detail */
 .nova-detail-card {
   padding: 1.5rem;
 }
@@ -706,7 +699,6 @@ body {
   background-color: #f8fafc;
 }
 
-/* Product Color Swatches */
 .nova-swatch {
   width: 26px;
   height: 26px;
@@ -744,7 +736,6 @@ body {
 .nova-swatch--razor-green { background-color: #16a34a; }
 .nova-swatch--charcoal { background-color: #334155; }
 
-/* Cart Page */
 .nova-auth-prompt-card {
   max-width: 460px;
   padding: 2.5rem;
@@ -866,7 +857,6 @@ body {
   color: var(--nova-muted);
 }
 
-/* Login & Account Page */
 .nova-login-shell {
   max-width: 840px;
 }
@@ -966,7 +956,6 @@ body {
   margin-bottom: 1.25rem;
 }
 
-/* Account Created Popup Modal */
 .nova-modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1024,7 +1013,6 @@ body {
   object-fit: contain;
 }
 
-/* Floating Cart Toast */
 .nova-floating-toast {
   position: fixed;
   bottom: 1.5rem;
@@ -1049,7 +1037,6 @@ body {
   }
 }
 
-/* Pagination */
 .nova-pagination {
   display: flex;
   flex-wrap: wrap;
@@ -1109,7 +1096,6 @@ body {
   box-shadow: 0 4px 10px rgba(26, 86, 219, 0.25);
 }
 
-/* Footer */
 .nova-footer {
   background: #0f172a;
   color: #cbd5e1;
@@ -1189,7 +1175,6 @@ body {
   color: #ffffff;
 }
 
-/* Responsive Media Queries */
 @media (min-width: 576px) {
   .nova-login-label,
   .nova-cart-label {

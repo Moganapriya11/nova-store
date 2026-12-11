@@ -34,7 +34,6 @@ export default function Navbar() {
 
   return (
     <header className="nova-header">
-      {/* Top Tier: Brand, Search, Account, Cart */}
       <div className="nova-top-bar">
         <div className="container">
           <div className="nova-top-row">
@@ -119,7 +118,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Second Tier: Categories Button + Navigation Links */}
       <nav className={`nova-subnav ${menuOpen ? 'is-open' : ''}`}>
         <div className="container nova-subnav-inner">
           <div className="position-relative">

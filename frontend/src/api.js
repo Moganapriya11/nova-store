@@ -1,9 +1,5 @@
 const API_BASE = '/api';
 
-/**
- * Centralized Fetch API wrapper.
- * Automatically attaches JWT token from localStorage and handles JSON parsing & HTTP errors.
- */
 export async function apiRequest(endpoint, options = {}) {
   const token = localStorage.getItem('nova_token');
   const headers = {

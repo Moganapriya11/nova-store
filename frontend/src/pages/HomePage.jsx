@@ -88,7 +88,6 @@ export default function HomePage() {
 
   return (
     <div className="container my-4">
-      {/* Hero Banner */}
       <section className="nova-hero mb-5">
         <div className="row align-items-center g-4">
           <div className="col-md-7">
@@ -118,7 +117,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Shop by Category */}
       <div className="nova-section-header">
         <div>
           <h4 className="nova-section-title">Shop by Category</h4>
@@ -143,7 +141,6 @@ export default function HomePage() {
         ))}
       </div>
 
-      {/* Featured Products */}
       <div className="nova-section-header">
         <div>
           <h4 className="nova-section-title">Featured Products</h4>

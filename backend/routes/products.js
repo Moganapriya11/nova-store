@@ -3,7 +3,6 @@ const pool = require('../db');
 
 const router = express.Router();
 
-// GET /api/products (Dynamic search, filtering, sorting, pagination)
 router.get('/', async (req, res) => {
   try {
     const {
@@ -96,7 +95,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-// GET /api/products/:id
 router.get('/:id', async (req, res) => {
   try {
     const [rows] = await pool.query('SELECT * FROM products WHERE id = ?', [req.params.id]);

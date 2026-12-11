@@ -56,7 +56,6 @@ export default function LoginPage() {
     <div className="container my-4 my-md-5 nova-login-shell">
       <div className="nova-panel overflow-hidden">
         <div className="row g-0">
-          {/* Left Visual Panel */}
           <div className="col-md-5 nova-login-aside">
             <div>
               <div className="nova-brand-link mb-3">
@@ -95,7 +94,6 @@ export default function LoginPage() {
             </div>
           </div>
 
-          {/* Right Panel: Signed-In Profile OR Sign In / Register Form */}
           <div className="col-md-7 nova-login-form-panel">
             {user ? (
               <div>

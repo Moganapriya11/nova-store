@@ -5,7 +5,6 @@ export default function Footer() {
     <footer className="nova-footer">
       <div className="container">
         <div className="row g-4 nova-footer-grid">
-          {/* Brand Column */}
           <div className="col-lg-4 col-md-6">
             <Link to="/" className="nova-brand-link mb-3">
               <span className="nova-brand-mark">
@@ -27,7 +26,6 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Shop Links */}
           <div className="col-6 col-lg-2 col-md-3">
             <h6 className="nova-footer-heading">Shop</h6>
             <ul className="nova-footer-links">
@@ -40,7 +38,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Account & Deals */}
           <div className="col-6 col-lg-3 col-md-3">
             <h6 className="nova-footer-heading">Customer Care</h6>
             <ul className="nova-footer-links">
@@ -53,7 +50,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Support & Promo */}
           <div className="col-lg-3 col-md-12">
             <h6 className="nova-footer-heading">Support &amp; Offers</h6>
             <p className="small text-secondary mb-2">
@@ -71,7 +67,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Copyright Bar */}
         <div className="nova-footer-bottom">
           <div>&copy; {new Date().getFullYear()} NOVA STORE. All rights reserved.</div>
           <div className="d-flex align-items-center gap-2">

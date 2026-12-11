@@ -34,7 +34,7 @@ export function StoreProvider({ children }) {
     localStorage.setItem('nova_user', JSON.stringify(userData));
     setUser(userData);
     setAuthPopup({
-      type: mode, // 'login' | 'register'
+      type: mode,
       name: userData.name,
     });
   };

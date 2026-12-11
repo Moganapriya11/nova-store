@@ -4,10 +4,8 @@ const authMiddleware = require('../middleware/auth');
 
 const router = express.Router();
 
-// All cart & checkout routes require JWT authentication
 router.use(authMiddleware);
 
-// GET /api/cart
 router.get('/', async (req, res) => {
   try {
     const [items] = await pool.query(
@@ -25,7 +23,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-// POST /api/cart
 router.post('/', async (req, res) => {
   try {
     const { product_id, quantity = 1, selected_color = 'Default', selected_storage = 'Standard' } = req.body;
@@ -55,7 +52,6 @@ router.post('/', async (req, res) => {
   }
 });
 
-// PUT /api/cart/:id
 router.put('/:id', async (req, res) => {
   try {
     const { quantity } = req.body;
@@ -74,7 +70,6 @@ router.put('/:id', async (req, res) => {
   }
 });
 
-// DELETE /api/cart/:id
 router.delete('/:id', async (req, res) => {
   try {
     await pool.query('DELETE FROM cart_items WHERE id = ? AND user_id = ?', [
@@ -88,7 +83,6 @@ router.delete('/:id', async (req, res) => {
   }
 });
 
-// GET /api/cart/orders
 router.get('/orders', async (req, res) => {
   try {
     const [orders] = await pool.query(
@@ -128,7 +122,6 @@ router.get('/orders', async (req, res) => {
   }
 });
 
-// POST /api/cart/checkout
 router.post('/checkout', async (req, res) => {
   const conn = await pool.getConnection();
   try {
